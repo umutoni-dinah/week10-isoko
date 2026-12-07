@@ -86,7 +86,8 @@ export const selectSubtotal = createSelector([selectCartItems], (items) =>
 
 export const selectDiscount = createSelector(
   [selectSubtotal, (state) => state.cart.coupon],
-  (subtotal, coupon) => Math.round(subtotal * (COUPONS[coupon] ?? 0)),
+ (subtotal, coupon) =>
+  Math.round(subtotal * (COUPONS[coupon] ?? 0) * 100) / 100,
 )
 
 export const selectDeliveryFee = createSelector([selectSubtotal], (subtotal) =>
