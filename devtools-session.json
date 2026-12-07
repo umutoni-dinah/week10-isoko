@@ -1,0 +1,4 @@
+{
+	"payload": "[{\"type\":\"ui/cartOpened\"},{\"type\":\"cart/couponRemoved\"},{\"type\":\"cart/couponSubmitted\",\"payload\":\"MURAKOZE10\"}]",
+	"preloadedState": "{\"cart\":{\"items\":[{\"id\":16,\"title\":\"Apple\",\"price\":1.99,\"thumbnail\":\"https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp\",\"stock\":8,\"qty\":2},{\"id\":17,\"title\":\"Beef Steak\",\"price\":12.99,\"thumbnail\":\"https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp\",\"stock\":86,\"qty\":1},{\"id\":18,\"title\":\"Cat Food\",\"price\":8.99,\"thumbnail\":\"https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp\",\"stock\":46,\"qty\":1}],\"coupon\":\"MURAKOZE10\",\"couponError\":null}}"
+}
